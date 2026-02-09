@@ -1,0 +1,302 @@
+[
+  {
+    "timestamp": "2026-02-04T09:33:56.645964",
+    "level": "ERROR",
+    "component": "AuthService",
+    "message": "[AuthService] Out of memory. Details: 249"
+  },
+  {
+    "timestamp": "2026-02-04T02:26:56.645964",
+    "level": "INFO",
+    "component": "AuthService",
+    "message": "[AuthService] User logged in. Details: 765"
+  },
+  {
+    "timestamp": "2026-02-04T10:02:56.645964",
+    "level": "INFO",
+    "component": "Database",
+    "message": "[Database] User logged in. Details: 961"
+  },
+  {
+    "timestamp": "2026-02-04T14:27:56.645964",
+    "level": "INFO",
+    "component": "AuthService",
+    "message": "[AuthService] Health check passed. Details: 635"
+  },
+  {
+    "timestamp": "2026-02-04T09:03:56.645964",
+    "level": "INFO",
+    "component": "AuthService",
+    "message": "[AuthService] User logged in. Details: 883"
+  },
+  {
+    "timestamp": "2026-02-04T07:19:56.645964",
+    "level": "INFO",
+    "component": "AuthService",
+    "message": "[AuthService] Health check passed. Details: 947"
+  },
+  {
+    "timestamp": "2026-02-04T06:43:56.645964",
+    "level": "INFO",
+    "component": "PaymentGateway",
+    "message": "[PaymentGateway] Health check passed. Details: 663"
+  },
+  {
+    "timestamp": "2026-02-04T16:18:56.645964",
+    "level": "WARNING",
+    "component": "Database",
+    "message": "[Database] Retrying connection. Details: 921"
+  },
+  {
+    "timestamp": "2026-02-04T10:04:56.645964",
+    "level": "INFO",
+    "component": "Database",
+    "message": "[Database] Transaction completed. Details: 769"
+  },
+  {
+    "timestamp": "2026-02-04T12:07:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] User logged in. Details: 956"
+  },
+  {
+    "timestamp": "2026-02-04T14:31:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] Transaction completed. Details: 282"
+  },
+  {
+    "timestamp": "2026-02-04T14:56:56.645964",
+    "level": "INFO",
+    "component": "PaymentGateway",
+    "message": "[PaymentGateway] Health check passed. Details: 442"
+  },
+  {
+    "timestamp": "2026-02-04T10:31:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] User logged in. Details: 502"
+  },
+  {
+    "timestamp": "2026-02-04T03:44:56.645964",
+    "level": "WARNING",
+    "component": "Webserver",
+    "message": "[Webserver] High latency detected. Details: 435"
+  },
+  {
+    "timestamp": "2026-02-04T18:45:56.645964",
+    "level": "WARNING",
+    "component": "AuthService",
+    "message": "[AuthService] Memory usage nearing limit. Details: 127"
+  },
+  {
+    "timestamp": "2026-02-04T13:58:56.645964",
+    "level": "INFO",
+    "component": "Database",
+    "message": "[Database] Transaction completed. Details: 139"
+  },
+  {
+    "timestamp": "2026-02-04T08:27:56.645964",
+    "level": "INFO",
+    "component": "Database",
+    "message": "[Database] User logged in. Details: 301"
+  },
+  {
+    "timestamp": "2026-02-04T11:29:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] Transaction completed. Details: 619"
+  },
+  {
+    "timestamp": "2026-02-04T05:52:56.645964",
+    "level": "WARNING",
+    "component": "Webserver",
+    "message": "[Webserver] Retrying connection. Details: 233"
+  },
+  {
+    "timestamp": "2026-02-04T12:01:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] User logged in. Details: 379"
+  },
+  {
+    "timestamp": "2026-02-04T16:11:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] Health check passed. Details: 202"
+  },
+  {
+    "timestamp": "2026-02-04T16:27:56.645964",
+    "level": "INFO",
+    "component": "AuthService",
+    "message": "[AuthService] Health check passed. Details: 112"
+  },
+  {
+    "timestamp": "2026-02-04T08:27:56.645964",
+    "level": "INFO",
+    "component": "Database",
+    "message": "[Database] Transaction completed. Details: 406"
+  },
+  {
+    "timestamp": "2026-02-04T12:37:56.645964",
+    "level": "WARNING",
+    "component": "AuthService",
+    "message": "[AuthService] Memory usage nearing limit. Details: 782"
+  },
+  {
+    "timestamp": "2026-02-04T15:07:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] User logged in. Details: 937"
+  },
+  {
+    "timestamp": "2026-02-04T03:51:56.645964",
+    "level": "WARNING",
+    "component": "Database",
+    "message": "[Database] High latency detected. Details: 848"
+  },
+  {
+    "timestamp": "2026-02-04T12:53:56.645964",
+    "level": "INFO",
+    "component": "Database",
+    "message": "[Database] Transaction completed. Details: 701"
+  },
+  {
+    "timestamp": "2026-02-04T04:02:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] Health check passed. Details: 372"
+  },
+  {
+    "timestamp": "2026-02-04T08:17:56.645964",
+    "level": "WARNING",
+    "component": "PaymentGateway",
+    "message": "[PaymentGateway] High latency detected. Details: 951"
+  },
+  {
+    "timestamp": "2026-02-04T08:24:56.645964",
+    "level": "ERROR",
+    "component": "AuthService",
+    "message": "[AuthService] Service unavailable. Details: 391"
+  },
+  {
+    "timestamp": "2026-02-04T16:19:56.645964",
+    "level": "INFO",
+    "component": "Database",
+    "message": "[Database] Transaction completed. Details: 695"
+  },
+  {
+    "timestamp": "2026-02-04T11:23:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] User logged in. Details: 302"
+  },
+  {
+    "timestamp": "2026-02-04T17:42:56.645964",
+    "level": "INFO",
+    "component": "PaymentGateway",
+    "message": "[PaymentGateway] Health check passed. Details: 240"
+  },
+  {
+    "timestamp": "2026-02-04T05:37:56.645964",
+    "level": "INFO",
+    "component": "Database",
+    "message": "[Database] Transaction completed. Details: 468"
+  },
+  {
+    "timestamp": "2026-02-04T17:59:56.645964",
+    "level": "INFO",
+    "component": "AuthService",
+    "message": "[AuthService] Health check passed. Details: 309"
+  },
+  {
+    "timestamp": "2026-02-04T09:06:56.645964",
+    "level": "INFO",
+    "component": "PaymentGateway",
+    "message": "[PaymentGateway] Health check passed. Details: 577"
+  },
+  {
+    "timestamp": "2026-02-04T13:43:56.645964",
+    "level": "WARNING",
+    "component": "AuthService",
+    "message": "[AuthService] Memory usage nearing limit. Details: 558"
+  },
+  {
+    "timestamp": "2026-02-04T12:17:56.645964",
+    "level": "INFO",
+    "component": "Database",
+    "message": "[Database] User logged in. Details: 160"
+  },
+  {
+    "timestamp": "2026-02-04T08:56:56.645964",
+    "level": "WARNING",
+    "component": "AuthService",
+    "message": "[AuthService] Memory usage nearing limit. Details: 579"
+  },
+  {
+    "timestamp": "2026-02-04T02:46:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] Transaction completed. Details: 439"
+  },
+  {
+    "timestamp": "2026-02-04T14:08:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] Health check passed. Details: 138"
+  },
+  {
+    "timestamp": "2026-02-04T05:31:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] Transaction completed. Details: 225"
+  },
+  {
+    "timestamp": "2026-02-04T12:01:56.645964",
+    "level": "WARNING",
+    "component": "PaymentGateway",
+    "message": "[PaymentGateway] Retrying connection. Details: 351"
+  },
+  {
+    "timestamp": "2026-02-04T14:38:56.645964",
+    "level": "INFO",
+    "component": "PaymentGateway",
+    "message": "[PaymentGateway] User logged in. Details: 881"
+  },
+  {
+    "timestamp": "2026-02-04T13:58:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] User logged in. Details: 901"
+  },
+  {
+    "timestamp": "2026-02-04T03:44:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] Health check passed. Details: 603"
+  },
+  {
+    "timestamp": "2026-02-04T07:14:56.645964",
+    "level": "WARNING",
+    "component": "Webserver",
+    "message": "[Webserver] High latency detected. Details: 387"
+  },
+  {
+    "timestamp": "2026-02-04T06:25:56.645964",
+    "level": "INFO",
+    "component": "Database",
+    "message": "[Database] Transaction completed. Details: 863"
+  },
+  {
+    "timestamp": "2026-02-04T10:36:56.645964",
+    "level": "ERROR",
+    "component": "Webserver",
+    "message": "[Webserver] Connection timeout. Details: 693"
+  },
+  {
+    "timestamp": "2026-02-04T08:13:56.645964",
+    "level": "INFO",
+    "component": "Webserver",
+    "message": "[Webserver] Transaction completed. Details: 457"
+  }
+]
