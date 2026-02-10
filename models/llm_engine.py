@@ -3,7 +3,7 @@ import random
 import json
 
 class LLMEngine:
-    def __init__(self, model_name="sshleifer/distilbart-cnn-12-6"):
+    def __init__(self, model_name="t5-small"):
         print(f"Loading LLM model: {model_name}...")
         # Summarization pipeline
         self.summarizer = pipeline("summarization", model=model_name)
@@ -15,7 +15,8 @@ class LLMEngine:
             return "No logs provided for analysis."
             
         # Combine logs into a single text block (truncate if too long for this demo)
-        text_block = " ".join([log['message'] for log in logs[:20]]) 
+        # T5-small works better with a prompt prefix
+        text_block = "summarize: " + " ".join([log['message'] for log in logs[:20]]) 
         
         try:
             summary = self.summarizer(text_block, max_length=150, min_length=30, do_sample=False)
